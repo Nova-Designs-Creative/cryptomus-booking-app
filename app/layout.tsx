@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(defaultUrl),
   title: "BookingApp - Schedule meetings and accept crypto payments",
   description: "Alternative to Calendly with cryptocurrency payment support via Cryptomus",
+  other: {
+    "cryptomus": "194ac12f",
+  },
 };
 
 const geistSans = Geist({
